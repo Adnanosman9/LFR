@@ -1,0 +1,18 @@
+Type,Product ,Reason,Link,Count,Price (USD)
+MCU,Arduino nano,This is the main brain,https://store.roboticsbd.com/development-boards/32-arduino-nano-robotics-bangladesh.html,1,3
+Capacitor,805,,https://www.daraz.com.bd/products/320pcs-720pcs-2500pcs-0603-0805-1206-smd-capacitor-kit-assorted-kit-163650values-pumudsy-1pf-1uf-i551054411-s2583846718.html?,1 set,4
+Resistor,805,,https://www.daraz.com.bd/products/660pcslot-0603-0805-1206-0402-0201-1-smd-chip-resistor-assorted-kit-1r-1m-ohm-33valuesx20pcs-resistance-sample-set-i551087101-s2584125147.html?,1 set,
+Power Inductors,994-MSS7348-334MEC,,https://www.mouser.com/en/ProductDetail/Coilcraft/MSS7348-334MEC?qs=0gpYmj5HUPLgVqMgMyLUeQ%3D%3D,1,2.24
+Diode,DO-214AC,,https://www.daraz.com.bd/products/5pcs-er1d-sma-do-214ac-smd-fast-recovery-diode-i319866655.html,1 set,3
+Sensor,ITR8307,,https://techshopbd.com/product/smd-ir-sensor-itr8307,8,2
+Motor Driver,ROB-14450,,https://store.roboticsbd.com/robotics-parts/684-motor-driver-dual-tb6612fng-1a-robotics-bangladesh.html,1,2
+Buck converter,MP1584EN,,https://www.daraz.com.bd/products/topnotch-store5pcslot-mp1584en-mp1584en-lf-z-sop8-dcdc-converter-chip-i419334184-s2056202722.html,1 set (5pcs),9
+linear voltage regulator,AMS1117-3.3,,https://techshopbd.com/product/ams1117-smd-voltage-regulator-33v,1,0.15
+Potentiometer,Bourns 3314J,,https://www.daraz.com.bd/products/shop-with-confidence-5pcslot-american-smd-trimmer-potentiometer-3314j-1-501e-resistance-500-i1577474058.html,1 set (5pcs),12
+Switch,Toogle switch,,https://www.daraz.com.bd/products/10mm-3-mts202-ac-125v-6a-3-3-spdt-10mm-i129806486-s1049591000.html?,1,1
+Battery,2s lipo battery,,https://www.daraz.com.bd/products/tattu-rline-550mah-2s-95c-lipo-battery-for-fpv-racing-i560646322-s2593515409.html?,1,15
+Motor ,N-20,,https://store.roboticsbd.com/motor/951-n20-dc-6v-200rpm-mini-metal-gear-motor-robotics-bangladesh.html,2,6
+Connector pin,male,,https://store.roboticsbd.com/robotics-parts/654-male-pin-header-single-row-short-in-bangladesh.html,1 set,0.1
+Connector pin,Female,,https://store.roboticsbd.com/connector/656-female-pin-header-single-row-254mm-robotics-bangladesh.html,1 set,0.1
+,,,,,
+Total,,,,,$59.59
